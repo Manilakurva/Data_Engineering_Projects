@@ -2,9 +2,9 @@
 
 ## Project Overview
 
-This project focuses on building an end-to-end Data Engineering pipeline for analysing fleet operations and delivery performance using Databricks.
+This project builds an end-to-end Data Engineering pipeline to analyse fleet operations and delivery performance using Databricks.
 
-The objective is to analyse delivery delays, route performance, driver efficiency, vehicle performance and fleet utilisation. The project uses delivery-related datasets to transform raw data into structured and meaningful business insights.
+The objective is to analyse delivery delays, route performance, driver efficiency, vehicle performance, and fleet utilisation. The project uses delivery-related datasets to transform raw data into structured and meaningful business insights.
 
 ## Technologies Used
 
